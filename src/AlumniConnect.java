@@ -5,10 +5,16 @@ public class AlumniConnect {
         Scanner  cin = new Scanner(System.in);
         int numOfConnections = cin.nextInt();
         String person;
-        HashMap<Integer, Set<Integer>> connections = new HashMap<>();
+        Map<Integer, Set<Integer>> friendLists = new HashMap<>();
+        Set<String> seenFriends = new HashSet<>();
 
         for (int i = 0; i < numOfConnections * 2; i++) {
             person = cin.next();
+            Set<Integer> persons = friendLists.get(person);
+            if (persons == null) {
+                persons = new HashSet<>();
+
+            }
         }
     }
 }
